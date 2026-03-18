@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/4.5/examples/carousel/">
+    <link href="https://getbootstrap.com/docs/4.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <link rel="icon" href="https://getbootstrap.com/docs/4.5/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+    <style>
+        /* Navbar background */
+        .navbar {
+            background-color: #2e8b57; /* Sea green */
+        }
+
+        /* Carousel background */
+        .carousel-inner {
+            height: 600px;
+            background-color: #98fb98; /* Pale green */
+        }
+
+        /* Carousel item styling */
+        .carousel-item {
+            height: 100%;
+            background-color: #66cdaa; /* Medium aquamarine */
+        }
+
+        /* Image styling for carousel */
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures images cover the entire area */
+        }
+
+        /* Placeholder styling */
+        .bd-placeholder-img {
+            padding: 20px;
+            background-color: #32cd32; /* Lime green */
+            color: #fff;
+        }
+
+        /* Button styling */
+        .btn-secondary {
+            background-color: #228b22; /* Forest green */
+            border-color: #006400; /* Dark green */
+        }
+
+        .btn-secondary:hover {
+            background-color: #6b8e23; /* Olive drab */
+            border-color: #556b2f; /* Dark olive green */
+        }
+
+        /* Section headings */
+        h2, .featurette-heading {
+            color: #006400; /* Dark green */
+        }
+
+        /* Footer */
+        footer {
+            background-color: #60c68c; /* Sea green */
+            color: #fff;
+        }
+
+        /* Image styling for featurettes */
+        .featurette-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures images cover the entire area */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+            <a class="navbar-brand" href="#">SkillForge</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="form-inline mt-2 mt-md-0">
+                    <input class="form-control mr-sm-2" type="text" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container marketing">
+            <div class="row">
+                <div class="col-lg-4">
+                    <svg class="bd-placeholder-img rounded-circle" width="140" height="150" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMin slice" focusable="false" role="img" aria-label="Placeholder: 140x140" style="padding: 20px;">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#777" />
+                        <text x="50%" y="50%" fill="#777" dy=".3em">140x140</text>
+                    </svg>
+                    <h2>Work by Strength, Not Title</h2>
+                    <p>Smarter assignments, better outcomes.</p>
+                </div>
+                <div class="col-lg-4">
+                    <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMin slice" focusable="false" role="img" aria-label="Placeholder: 140x140" style="padding: 20px;">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#777" />
+                        <text x="50%" y="50%" fill="#777" dy=".3em">140x140</text>
+                    </svg>
+                    <h2>Train Like It’s Real</h2>
+                    <p>Our AI mentors simulate real-world job scenarios so users can practice, fail safely, and grow confidently—before the real deadlines hit.
+
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMin slice" focusable="false" role="img" aria-label="Placeholder: 140x140" style="padding: 20px;">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#777" />
+                        <text x="50%" y="50%" fill="#777" dy=".3em">140x140</text>
+                    </svg>
+                    <h2>Made for Every Voice
+                    </h2>
+                    <p>With built-in support for voice, text, and visual communication, our tools empower diverse teams to collaborate their way—clearly and comfortably.
+                    </p>
+                </div>
+            </div>
+
+            <hr class="featurette-divider">
+            <div class="row featurette">
+                <div class="col-md-7">
+                    <h2 class="featurette-heading">Welcome to the Future of Inclusive Work & Learning
+                        
+                    <p class="lead">At the heart of our platform lies a simple yet powerful idea: everyone deserves a workspace and training experience designed around their unique strengths. We leverage cutting-edge machine learning (ML) to personalize job coaching and development. By analyzing learning preferences, skill levels, and behavioral patterns, our system tailors training programs that grow with you—making learning intuitive, relevant, and deeply effective.
+
+                    </p>
+                </div>
+                <div class="col-md-5">
+                    <img src="img1.jpg" class="featurette-image img-fluid mx-auto" alt="Sustainable Agriculture Technology" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+            <hr class="featurette-divider">
+            <div class="row featurette">
+                <div class="col-md-7 order-md-2">
+                    <h2 class="featurette-heading">AI-Powered Suggestions: <span class="text-muted">See for yourself!</span></h2>
+                    <p class="lead">Learning by doing is the most effective way to gain confidence. Our AI-powered mentors simulate real-life job scenarios across industries, allowing users to develop practical, job-ready skills in a safe and guided environment. Whether you're preparing for a new role or adapting to workplace changes, these simulations offer contextual, hands-on learning experiences that mirror the modern work environment.
+                    </p>
+                </div>
+                <div class="col-md-5 order-md-1">
+                    <img src="img2.jpg" class="featurette-image img-fluid mx-auto" alt="Smart Farming Concept" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+            <hr class="featurette-divider">
+            <div class="row featurette">
+                <div class="col-md-7">
+                    <h2 class="featurette-heading">A Safe Space for Growth and Feedback</h2>
+                    <p class="lead">Teams can share ideas, raise concerns, and celebrate wins without fear—fueling a culture of continuous improvement, trust, and inclusion</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="img3.jpg" class="featurette-image img-fluid mx-auto" alt="Risk Notifications" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+            <hr class="featurette-divider">
+        </div>
+    </main>
+
+    <footer class="container">
+        <p class="float-right"><a href="#">Back to top</a></p>
+        <p>&copy; Company, Inc. &middot; <a href="#">Privacy</a> &middot; <a href="#">Terms</a></p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js" integrity="sha384-JU5DeuUOPfiE96N85fO5JtZPEBzGxYbYoIhYfZywU2z7l2/g5HE6GshhlJ8V1HcM" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgG5b5f5KlvC6xq05e/o2qv2s63jLZAfA9qfRrbPjZBdxTp2V7j" crossorigin="anonymous"></script>
+</body>
+</html>
